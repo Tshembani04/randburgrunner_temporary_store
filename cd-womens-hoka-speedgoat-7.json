@@ -1,0 +1,26 @@
+{
+  "handle": "womens-hoka-speedgoat-7",
+  "url": "product-womens-hoka-speedgoat-7.html",
+  "title": "Women's Speedgoat 7",
+  "vendor": "HOKA",
+  "image": "assets/shoes/womens-hoka-speedgoat-7-bms-1.jpg",
+  "price": "R 3 295",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

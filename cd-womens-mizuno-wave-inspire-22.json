@@ -1,0 +1,26 @@
+{
+  "handle": "womens-mizuno-wave-inspire-22",
+  "url": "product-womens-mizuno-wave-inspire-22.html",
+  "title": "Women's Wave Inspire 22",
+  "vendor": "Mizuno",
+  "image": "assets/shoes/womens-mizuno-wave-inspire-22-j1gd264471-1.jpg",
+  "price": "R 3 499",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Stability",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 5
+  },
+  "bigg": null
+}

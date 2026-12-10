@@ -1,0 +1,26 @@
+{
+  "handle": "mens-brooks-glycerin-gts-23",
+  "url": "product-mens-brooks-glycerin-gts-23.html",
+  "title": "Men's Glycerin GTS 23",
+  "vendor": "Brooks",
+  "image": "assets/shoes/mens-brooks-glycerin-gts-23-092-1.jpg",
+  "price": "R 3 995",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Stability",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 5
+  },
+  "bigg": null
+}

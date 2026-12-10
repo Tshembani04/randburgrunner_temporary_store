@@ -1,0 +1,26 @@
+{
+  "handle": "mens-brooks-ghost-amp",
+  "url": "product-mens-brooks-ghost-amp.html",
+  "title": "Men's Ghost AMP",
+  "vendor": "Brooks",
+  "image": "assets/shoes/mens-brooks-ghost-amp-189-1.jpg",
+  "price": "R 3 495",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

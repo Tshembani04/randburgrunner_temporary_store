@@ -1,0 +1,26 @@
+{
+  "handle": "womens-hoka-arahi-9",
+  "url": "product-womens-hoka-arahi-9.html",
+  "title": "Women's Arahi 9",
+  "vendor": "HOKA",
+  "image": "assets/shoes/womens-hoka-arahi-9-vwl-1.jpg",
+  "price": "R 3 195",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Stability",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 5
+  },
+  "bigg": null
+}

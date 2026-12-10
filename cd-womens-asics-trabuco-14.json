@@ -1,0 +1,26 @@
+{
+  "handle": "womens-asics-trabuco-14",
+  "url": "product-womens-asics-trabuco-14.html",
+  "title": "Women's Trabuco 14",
+  "vendor": "ASICS",
+  "image": "assets/shoes/womens-asics-trabuco-14-002-1.jpg",
+  "price": "R 3 295",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

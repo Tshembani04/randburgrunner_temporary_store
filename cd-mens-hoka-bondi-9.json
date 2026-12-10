@@ -1,0 +1,26 @@
+{
+  "handle": "mens-hoka-bondi-9",
+  "url": "product-mens-hoka-bondi-9.html",
+  "title": "Men's Bondi 9",
+  "vendor": "HOKA",
+  "image": "assets/shoes/mens-hoka-bondi-9-bwht-1.jpg",
+  "price": "R 3 795",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": "[Sample placeholder — runs and runners it suits.]"
+}

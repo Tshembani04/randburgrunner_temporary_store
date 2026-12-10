@@ -1,0 +1,26 @@
+{
+  "handle": "womens-hoka-torrent-5",
+  "url": "product-womens-hoka-torrent-5.html",
+  "title": "Women's Torrent 5",
+  "vendor": "HOKA",
+  "image": "assets/shoes/womens-hoka-torrent-5-sryc-1.jpg",
+  "price": "R 3 395",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

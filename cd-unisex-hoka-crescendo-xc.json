@@ -1,0 +1,26 @@
+{
+  "handle": "unisex-hoka-crescendo-xc",
+  "url": "product-unisex-hoka-crescendo-xc.html",
+  "title": "Crescendo XC",
+  "vendor": "HOKA",
+  "image": "assets/shoes/unisex-hoka-crescendo-xc-dbepm-1.jpg",
+  "price": "R 2 595",
+  "available": true,
+  "specs": {
+    "terrain": "Cross-country",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "womens-hoka-mach-6",
+  "url": "product-womens-hoka-mach-6.html",
+  "title": "Women's Mach 6",
+  "vendor": "HOKA",
+  "image": "assets/shoes/womens-hoka-mach-6-isk-1.jpg",
+  "price": "R 3 395",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

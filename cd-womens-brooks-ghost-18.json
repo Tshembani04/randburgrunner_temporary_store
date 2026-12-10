@@ -1,0 +1,26 @@
+{
+  "handle": "womens-brooks-ghost-18",
+  "url": "product-womens-brooks-ghost-18.html",
+  "title": "Women's Ghost 18",
+  "vendor": "Brooks",
+  "image": "assets/shoes/womens-brooks-ghost-18-161-1.jpg",
+  "price": "R 3 395",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": "[Sample placeholder — runs and runners it suits.]"
+}

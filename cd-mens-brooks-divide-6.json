@@ -1,0 +1,26 @@
+{
+  "handle": "mens-brooks-divide-6",
+  "url": "product-mens-brooks-divide-6.html",
+  "title": "Men's Divide 6",
+  "vendor": "Brooks",
+  "image": "assets/shoes/mens-brooks-divide-6-061-1.jpg",
+  "price": "R 2 595",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

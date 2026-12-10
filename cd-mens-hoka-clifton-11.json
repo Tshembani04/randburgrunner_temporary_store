@@ -1,0 +1,26 @@
+{
+  "handle": "mens-hoka-clifton-11",
+  "url": "product-mens-hoka-clifton-11.html",
+  "title": "Men's Clifton 11",
+  "vendor": "HOKA",
+  "image": "assets/shoes/mens-hoka-clifton-11-flck-w-1.jpg",
+  "price": "R 3 095",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

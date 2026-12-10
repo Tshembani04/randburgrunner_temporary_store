@@ -1,0 +1,26 @@
+{
+  "handle": "womens-brooks-cascadia-20",
+  "url": "product-womens-brooks-cascadia-20.html",
+  "title": "Women's Cascadia 20",
+  "vendor": "Brooks",
+  "image": "assets/shoes/womens-brooks-cascadia-20-038-1.jpg",
+  "price": "R 3 795",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

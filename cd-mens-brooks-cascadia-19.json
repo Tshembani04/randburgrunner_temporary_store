@@ -1,0 +1,26 @@
+{
+  "handle": "mens-brooks-cascadia-19",
+  "url": "product-mens-brooks-cascadia-19.html",
+  "title": "Men's Cascadia 19",
+  "vendor": "Brooks",
+  "image": "assets/shoes/mens-brooks-cascadia-19-017-1.jpg",
+  "price": "R 3 595",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "unisex-asics-superblast-3",
+  "url": "product-unisex-asics-superblast-3.html",
+  "title": "SUPERBLAST 3",
+  "vendor": "ASICS",
+  "image": "assets/shoes/unisex-asics-superblast-3-800-1.jpg",
+  "price": "R 4 695",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

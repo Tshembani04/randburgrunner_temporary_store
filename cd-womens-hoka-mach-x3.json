@@ -1,0 +1,26 @@
+{
+  "handle": "womens-hoka-mach-x3",
+  "url": "product-womens-hoka-mach-x3.html",
+  "title": "Women's Mach X3",
+  "vendor": "HOKA",
+  "image": "assets/shoes/womens-hoka-mach-x3-gblv-1.jpg",
+  "price": "R 3 995",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

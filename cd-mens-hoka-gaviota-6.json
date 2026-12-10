@@ -1,0 +1,26 @@
+{
+  "handle": "mens-hoka-gaviota-6",
+  "url": "product-mens-hoka-gaviota-6.html",
+  "title": "Men's Gaviota 6",
+  "vendor": "HOKA",
+  "image": "assets/shoes/mens-hoka-gaviota-6-bwht-w-1.jpg",
+  "price": "R 3 695",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Stability",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 5
+  },
+  "bigg": null
+}

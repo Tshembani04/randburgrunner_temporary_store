@@ -1,0 +1,26 @@
+{
+  "handle": "mens-hoka-challenger-8",
+  "url": "product-mens-hoka-challenger-8.html",
+  "title": "Men's Challenger 8",
+  "vendor": "HOKA",
+  "image": "assets/shoes/mens-hoka-challenger-8-stvr-1.jpg",
+  "price": "R 2 995",
+  "available": true,
+  "specs": {
+    "terrain": "Trail",
+    "support": "Neutral",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 3
+  },
+  "bigg": null
+}

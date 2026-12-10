@@ -1,0 +1,26 @@
+{
+  "handle": "mens-new-balance-860v15",
+  "url": "product-mens-new-balance-860v15.html",
+  "title": "Men's Fresh Foam X 860v15",
+  "vendor": "New Balance",
+  "image": "assets/shoes/mens-new-balance-860v15-9hy-1.jpg",
+  "price": "R 3 195",
+  "available": true,
+  "specs": {
+    "terrain": "Road",
+    "support": "Stability",
+    "weight_g": null,
+    "drop_mm": null,
+    "stack_heel_mm": null,
+    "stack_forefoot_mm": null,
+    "foam": null,
+    "plate": null
+  },
+  "scales": {
+    "cushioning": 4,
+    "responsiveness": 3,
+    "flexibility": 3,
+    "stability": 5
+  },
+  "bigg": null
+}
